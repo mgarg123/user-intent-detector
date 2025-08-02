@@ -1,0 +1,22 @@
+{
+  "name": "user-intent-detector",
+  "private": "true",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "turbo": "^2.5.5"
+  },
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ]
+}
